@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+@import '@uiw/react-markdown-preview/markdown.css';
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom utilities */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 마크다운 상세 보기: 앱 본문 색과 맞춤 */
+.memo-markdown-view .wmde-markdown,
+.memo-markdown-view .wmde-markdown-var {
+  color: #1f2937;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+}
+
+.memo-markdown-view .wmde-markdown pre {
+  background: #f3f4f6;
+}
+
+/*
+  Tailwind Preflight가 ul/ol에 list-style: none만 두고,
+  .wmde-markdown ul 규칙은 margin/padding만 지정해 list-style을 덮지 않아
+  전역 ul 규칙 때문에 마크다운 불릿( - 목록 )이 보이지 않는 문제가 난다.
+*/
+.wmde-markdown ul:not(.no-list) {
+  list-style-type: disc;
+  list-style-position: outside;
+}
+
+.wmde-markdown ol:not(.no-list) {
+  list-style-type: decimal;
+  list-style-position: outside;
+}
+
+.wmde-markdown ul:not(.no-list) ul {
+  list-style-type: circle;
+}
+
+.wmde-markdown ul:not(.no-list) ul ul {
+  list-style-type: square;
+}
+
+.wmde-markdown li {
+  display: list-item;
+}

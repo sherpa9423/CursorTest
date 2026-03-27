@@ -1,0 +1,10 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="26.418841">
+<testsuite name="e2e\memo-crud.spec.ts" timestamp="2026-03-27T07:42:08.025Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.825" errors="0">
+<testcase name="메모 CRUD › 메모를 생성하고 수정한 뒤 삭제할 수 있다" classname="e2e\memo-crud.spec.ts" time="4.825">
+</testcase>
+</testsuite>
+<testsuite name="e2e\memo-summary.spec.ts" timestamp="2026-03-27T07:42:08.025Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.466" errors="0">
+<testcase name="메모 AI 요약 › 요약 생성 후 결과가 표시되고 저장된다" classname="e2e\memo-summary.spec.ts" time="3.466">
+</testcase>
+</testsuite>
+</testsuites>
